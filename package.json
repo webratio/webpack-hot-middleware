@@ -17,7 +17,8 @@
     "test": "mocha",
     "coverage": "nyc npm run test",
     "lint": "eslint . --max-warnings 0",
-    "prettier": "prettier --write ."
+    "prettier": "prettier --write .",
+    "prepack": "npx wr-license-checker"
   },
   "repository": {
     "type": "git",
@@ -30,6 +31,7 @@
     "strip-ansi": "^6.0.0"
   },
   "devDependencies": {
+    "@wrtools/license-checker": "^1.2.1",
     "eslint": "^7.19.0",
     "eslint-plugin-prettier": "^3.3.1",
     "express": "^4.17.1",
